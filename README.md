@@ -29,6 +29,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://cyberbriefing.info" target="_blank">CyberBriefing API</a>
+        </td>
+        <td>
+            REST API with 2.7M cybersecurity articles, 103K CVEs (CVSS, exploit status, affected products), IOC lookup, and threat actor profiles spanning 27 years. Free tier available. STIX 2.1 compatible feed.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml" target="_blank">APT Groups and Operations</a>
         </td>
         <td>
